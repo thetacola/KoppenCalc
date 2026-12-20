@@ -70,7 +70,7 @@ function calcKoppen() {
 	// TODO: average out the 3 closest stations to get a more accurate climate
 	
 	var climatedata = allTextLines[closestStation];
-	var splitData = climatedata.split(",");
+	var splitData = climatedata.split(",").map(Number);
 	
 	var koppenCode = "";
 	
